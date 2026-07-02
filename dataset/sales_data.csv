@@ -1,0 +1,6 @@
+Order ID,Date,Customer,Product,Category,Region,Quantity,Unit Price,Revenue,Profit
+ORD001,01-01-2025,Alice,Laptop,Electronics,North,2,600,1200,300
+ORD002,02-01-2025,Bob,Mouse,Electronics,South,5,20,100,35
+ORD003,03-01-2025,Charlie,Chair,Furniture,East,3,80,240,60
+ORD004,04-01-2025,David,Desk,Furniture,West,1,200,200,50
+ORD005,05-01-2025,Emma,Phone,Electronics,North,4,350,1400,280
